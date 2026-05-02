@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi there! I'm Artemy 👋
 
-<!--
-**ussesent/ussesent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student. Focused on backend development, system internals, and building scalable Java applications.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Backend:** Java (Core, Collections, JVM), Spring Boot/MVC/Data JPA, Hibernate, PostgreSQL.
+* **Infrastructure & Tools:** Docker, Git, Maven/Gradle, IntelliJ IDEA.
+* **Frontend:** React, JS (for full-stack awareness).
+
+### 🚀 Focus & Interests
+* **Backend Internals:** Exploring Spring framework internals and mechanisms to understand how abstractions work under the hood.
+* **Clean Code:** Implementing maintainable architecture and efficient algorithms.
+* **Current Goal:** Preparing for backend developer internships and contributing to Open Source.
